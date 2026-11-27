@@ -87,6 +87,14 @@ fs.writeFileSync(path.join(ROOT, "Packages"), packages);
 fs.writeFileSync(path.join(ROOT, "Packages.gz"), zlib.gzipSync(Buffer.from(packages, "utf8"), { level: 9 }));
 
 const packagesBuf = fs.readFileSync(path.join(ROOT, "Packages"));
+// Release 里的校验和必须覆盖客户端会下载的每一个索引文件。
+// Sileo 优先取 Packages.gz，只列 Packages 会直接报 "Hash for Packages.g is invalid"。
+const indexFiles = ["Packages", "Packages.gz"].filter((f) => fs.existsSync(path.join(ROOT, f)));
+const sumLines = (algo) => indexFiles.map((f) => {
+  const buf = fs.readFileSync(path.join(ROOT, f));
+  return ` ${hash(buf, algo)} ${buf.length} ${f}`;
+});
+
 const release = [
   `Origin: ${ORIGIN}`,
   `Label: ${LABEL}`,
@@ -98,11 +106,11 @@ const release = [
   "Description: DeepSeek Harness 的越狱源（RootHide rootless）",
   `Date: ${new Date().toUTCString()}`,
   "MD5Sum:",
-  ` ${hash(packagesBuf, "md5")} ${packagesBuf.length} Packages`,
+  ...sumLines("md5"),
   "SHA1:",
-  ` ${hash(packagesBuf, "sha1")} ${packagesBuf.length} Packages`,
+  ...sumLines("sha1"),
   "SHA256:",
-  ` ${hash(packagesBuf, "sha256")} ${packagesBuf.length} Packages`,
+  ...sumLines("sha256"),
   "",
 ].join("\n");
 fs.writeFileSync(path.join(ROOT, "Release"), release);
