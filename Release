@@ -6,13 +6,13 @@ Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: DeepSeek Harness 的越狱源（RootHide rootless）
-Date: Fri, 27 Nov 2026 17:11:26 GMT
+Date: Fri, 27 Nov 2026 17:14:46 GMT
 MD5Sum:
- ea68c3b27cd0e22af13c55f8590fecea 2650 Packages
- 73f21c4863994927ec113d65049df5f9 1265 Packages.gz
+ 45945f0b8c33e0a5e51f9a82b9fca514 2650 Packages
+ 60dd19418eea9aa0f5b30cac1e2fa99f 1264 Packages.gz
 SHA1:
- f20686a389af86ea00e884d9235bf47c307fb12f 2650 Packages
- 493fc7be1183553eafe3397855cffd0048941d34 1265 Packages.gz
+ 7596e1dc43ffa6b091450048bdc2a35d9624a7c5 2650 Packages
+ b24b7aee98eaced5df7929c05c6538aa49a3dd38 1264 Packages.gz
 SHA256:
- e6120b9d98ad1f08d68963b5b31ce8a1d0c0f0a8fa6e9efb66170ef7c36cce6b 2650 Packages
- 8ced5e590e3774978c79074645fe07765bd1c8f68b409885a942d328db4ec979 1265 Packages.gz
+ 58b84f86e93fe589fb0ebf3e9a956ca3f6a32aaec2e9a15a5c95fa93caa7fbdf 2650 Packages
+ 9fa33728d0fc524b6d15c65cfbdcd578fffa766e078bf6834f5e59bc5a0df59f 1264 Packages.gz
