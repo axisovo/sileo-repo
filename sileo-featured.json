@@ -1,0 +1,20 @@
+{
+  "featured": [
+    {
+      "package": "com.axisovo.dsh-ios-roothide-slim",
+      "icon": "./icons/icon-512.png",
+      "title": "DSH — DeepSeek Harness",
+      "subtitle": "iOS RootHide 越狱上的双端客户端",
+      "banner": "./icons/icon-512.png",
+      "order": 0
+    },
+    {
+      "package": "com.axisovo.dsh-ios-roothide",
+      "icon": "./icons/icon-512.png",
+      "title": "DSH — DeepSeek Harness",
+      "subtitle": "iOS RootHide 越狱上的双端客户端",
+      "banner": "./icons/icon-512.png",
+      "order": 1
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Origin: axisovo
+Label: axis 的越狱源 · DSH
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: DeepSeek Harness 的越狱源（RootHide rootless）
+Date: Fri, 27 Nov 2026 16:10:19 GMT
+MD5Sum:
+ d84cab7db79791e2eec9942ef48c36e7 2726 Packages
+SHA1:
+ ce43f5682d123263d071b901a6bd45b6a91471fa 2726 Packages
+SHA256:
+ 9293519d12a73fd7aa31367d132fad647109a14aff9ea59a645319caa125d094 2726 Packages

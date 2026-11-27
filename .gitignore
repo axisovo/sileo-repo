@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.DS_Store
+dist/
+.build/
+# 超过 blob 上限的包走 Release，不进 git
+debs/dsh-ios-roothide_0.3.0_iphoneos-arm64.deb
