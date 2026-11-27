@@ -17,7 +17,7 @@ const API = "https://api.github.com";
 
 const IGNORE_DIRS = new Set([".git", "node_modules", ".reghome", "scratch", "dist", ".build"]);
 
-/** 读 .gitignore，避免把大文件/构建产物推上去（比如路由到 Release 的 deb）。 */
+/** 读 .gitignore：大包（走 Release 的那些）不能进 git。 */
 function loadGitignore(root) {
   const rules = [];
   let text = "";
