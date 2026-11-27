@@ -46,6 +46,34 @@ GITHUB_TOKEN=... node scripts/upload.mjs
 
 索引里的 `Size` / `SHA256` 都是脚本现算的，不要手改。
 
+## 两个必须记住的坑
+
+**1. `Release` 必须登记客户端会下载的每一个索引文件**
+
+Sileo 默认取 `Packages.gz`，如果你的 `Release` 里只写了 `Packages` 的校验和，就会报：
+
+```
+Hash for Packages.g from https://…/ is invalid!
+```
+
+`build-repo.mjs` 现在对 `Packages` 与 `Packages.gz` 都算 MD5/SHA1/SHA256。自查：
+
+```bash
+curl -s https://axisovo.github.io/sileo-repo/Release | grep -A3 '^SHA256:'
+# 应看到两行：Packages 与 Packages.gz
+```
+
+**2. `Architecture` 必须和设备 `dpkg --print-architecture` 对得上**
+
+AP16 会按架构硬过滤，对不上的包**不报错、直接不显示**，看起来就像源是空的。
+
+| 环境 | 值 |
+|---|---|
+| rootful（老旧越狱） | `iphoneos-arm` |
+| rootless + arm64 bootstrap | `iphoneos-arm64` |
+| rootless + arm64e bootstrap（本项目实测设备） | `iphoneos-arm64e` |
+| 与架构无关（JS + arm64 二进制） | **`all`** ← 本项目采用，两类设备都能看到 |
+
 ## 为什么是 RootHide 格式
 
 - 所有包架构写 `iphoneos-arm64`（rootless）
