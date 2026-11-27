@@ -1,71 +1,71 @@
 Package: com.axisovo.dsh-cli-lingjia
 Name: DSH CLI (lingjia)
 Version: 0.1.0
-Architecture: iphoneos-arm64
+Architecture: all
 Section: Development
 Priority: optional
 Depends: firmware (>= 15.0)
 Maintainer: axisovo
 Author: axisovo
 Tag: purpose::extension, role::hacker
-Filename: ./debs/dsh-cli-lingjia_0.1.0_iphoneos-arm64.deb
-Size: 43928
-MD5sum: b6fa240cd3cca93c2cac31be50b912c4
-SHA1: f884b3f42c97ca0629db54a9354bc06d106bb60e
-SHA256: 201cebcbe86da4faf2c529f2415504c0afb36ed925626e7305ea6ce6826f4f6c
+Filename: ./debs/dsh-cli-lingjia_0.1.0_all.deb
+Size: 43956
+MD5sum: c0319e38c7d493e52e9026727f24e0d5
+SHA1: 6c9e6c30ce2212c69a81f8a6e6ac7a1d76afbec4
+SHA256: 368b9f06eef6f2d6cab29e0e9071083a25667850b85ab06d1715111c0a6318ad
 Description: DeepSeek Harness 纯 CLI 客户端，集成破甲（dsh-purge-lingjia）。
  提供 ds 命令行与 /purge 全套命令，不含 web 端适配层。
 
 Package: com.axisovo.dsh-ios-roothide-slim
 Name: DSH iOS RootHide (slim)
 Version: 0.3.0
-Architecture: iphoneos-arm64
+Architecture: all
 Section: Development
 Priority: optional
 Depends: firmware (>= 15.0)
 Maintainer: axisovo
 Author: axisovo
 Tag: purpose::extension, role::hacker
-Filename: ./debs/dsh-ios-roothide-slim_0.3.0_iphoneos-arm64.deb
-Size: 483944
-MD5sum: 48d51fc89934453552a02011e33f3282
-SHA1: 4535901551a3e4d1ca3d820991db832e43222675
-SHA256: 84bbb14a8a01ad433dc12461581566b1116c64e828b266febe70fef1cb9d84e3
+Filename: ./debs/dsh-ios-roothide-slim_0.3.0_all.deb
+Size: 483988
+MD5sum: 966b21721436ac3987bd16175cd3ccbe
+SHA1: c6472469c42853883db103fcddc94310db06040d
+SHA256: 4aebf7148669c3bb2a18366d3b577b28c13ad9ce9eda5ccbb85f76271f560c75
 Description: DSH 双端的轻量档：只装 iOS 适配层与启动器，依赖设备已有的 dsh 安装。
  提供 ds 命令行、本地 web 界面（Safari 16 适配 + 一键重启）与开机自启的 web 服务。
 
 Package: com.axisovo.dsh-ios-roothide
 Name: DSH iOS RootHide
 Version: 0.3.0
-Architecture: iphoneos-arm64
+Architecture: all
 Section: Development
 Priority: optional
 Depends: firmware (>= 15.0)
 Maintainer: axisovo
 Author: axisovo
 Tag: purpose::extension, role::hacker
-Filename: https://github.com/axisovo/sileo-repo/releases/download/v0.3.0/dsh-ios-roothide_0.3.0_iphoneos-arm64.deb
-Size: 42893300
-MD5sum: 39597024162edb01511cc7255ada8690
-SHA1: 4c52e740ab927168c671c6fe833d81397610596a
-SHA256: 2a6e50f5e4bfe409f1051c3e381506d232f926f35b9ef18754cdf30da1848539
+Filename: https://github.com/axisovo/sileo-repo/releases/download/v0.3.0/dsh-ios-roothide_0.3.0_all.deb
+Size: 42884036
+MD5sum: e153f60b4fc0039c0b81874897920956
+SHA1: 883b1029751a531816d177747b73b85e58ca73b1
+SHA256: a17167bea78f32bf88b9515ec61de3fbe3972474844d720fb76b2640865953c2
 Description: DeepSeek Harness 双端适配包（web 端 + cli 端），为 RootHide rootless 越狱准备。
  提供 ds 命令行、本地 web 界面（Safari 16 适配 + 一键重启）与开机自启的 web 服务。
 
 Package: com.axisovo.dsh-mobile
 Name: DSH Mobile
 Version: 0.1.0
-Architecture: iphoneos-arm64
+Architecture: all
 Section: Development
 Priority: optional
 Depends: firmware (>= 15.0)
 Maintainer: axisovo
 Author: axisovo
 Tag: purpose::extension
-Filename: ./debs/dsh-mobile_0.1.0_iphoneos-arm64.deb
-Size: 188980
-MD5sum: f5980757a4589c77bb027bd9c675aec4
-SHA1: 20c54dac1314f90a0204a8fc94f24ae02005b3ff
-SHA256: 3245940bfd56052cfeb4d9d4cad112c94970f540d5200af61709d811a96be062
+Filename: ./debs/dsh-mobile_0.1.0_all.deb
+Size: 189016
+MD5sum: d2e1f7a308da0d867360aca444ac166a
+SHA1: a802c514761d38df75a2ddb31b6b378d2cc9b9cf
+SHA256: e6556725775ccd125b447f5aba1f6a93c4fb36dce1d31672c98ad646cfd2f6b5
 Description: DeepSeek Harness 移动客户端外壳（PWA / WebClip / 控制台）。
  装好后运行 dsh-mobile-install <dist 路径> 落地到 dsh 的 web 前端目录。
