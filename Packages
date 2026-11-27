@@ -1,6 +1,6 @@
 Package: com.axisovo.dsh-cli-lingjia
 Name: DSH CLI (lingjia)
-Version: 0.4.0
+Version: 0.4.1
 Architecture: all
 Section: Development
 Priority: optional
@@ -8,11 +8,11 @@ Depends: firmware (>= 15.0)
 Maintainer: axisovo
 Author: axisovo
 Tag: purpose::extension, role::hacker
-Filename: ./debs/dsh-cli-lingjia_0.4.0_all.deb
-Size: 80564
-MD5sum: effe2fb90ff7233ff2ede28a22770832
-SHA1: 4f2bab701803d114cbead3d6028afc84dbebf1f3
-SHA256: ea844762b7d1c0c8c1c538e00c5244a544f954de9ad946aba87413d395541451
+Filename: ./debs/dsh-cli-lingjia_0.4.1_all.deb
+Size: 81748
+MD5sum: 5850d5b50ec91c93b844f6a96c4e6d12
+SHA1: 2d4276015cb57057e07dc147ed5bdcbc039b4b2a
+SHA256: edba454997fcbbd53e41d411f05d8b2dc4992eb40341cd4bc218c85a17c214a2
 Description: DeepSeek Harness 纯 CLI 客户端，集成破甲（dsh-purge-lingjia）。
  提供 ds 命令行与 /purge 全套命令，不含 web 端适配层。
 
