@@ -17,7 +17,7 @@ Description: DSH 的 web 端控制入口：启动/重启/查看本地服务，�
 
 Package: com.axisovo.dsh-cli
 Name: DSH CLI
-Version: 0.8.1
+Version: 0.8.2
 Architecture: all
 Section: Development
 Priority: optional
@@ -25,10 +25,10 @@ Depends: firmware (>= 15.0)
 Maintainer: axisovo
 Author: axisovo
 Tag: purpose::extension, role::hacker
-Filename: https://github.com/axisovo/sileo-repo/releases/download/v0.8.1/dsh-cli_0.8.1_all.deb
-Size: 35385220
-MD5sum: 5f269abc7e86acdbd0e8067fa35d3e52
-SHA1: 8e5ca85505cab13f35afc2fea0b4320ce839f640
-SHA256: e28c9815ffd69ce6268a03c9729afe37158d45c15e2c52bcbf4213c9c2cd2672
+Filename: https://github.com/axisovo/sileo-repo/releases/download/v0.8.2/dsh-cli_0.8.2_all.deb
+Size: 35389944
+MD5sum: 6369e53a7230e854ae7377ffba2b7500
+SHA1: 9208bb6974cc51b0c708ca0a18dc62982b29c889
+SHA256: 9090142b9584e776c121e2443eac4921cfcdb2d50d84b5eadd1817aa6be06b7f
 Description: DeepSeek Harness 纯 CLI 客户端，集成破甲（dsh-purge-lingjia）。
  提供 ds 命令行与 /purge 全套命令，不含 web 端适配层。
