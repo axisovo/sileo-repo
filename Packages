@@ -1,6 +1,6 @@
 Package: com.axisovo.dsh-web
 Name: DSH Web
-Version: 0.2.0
+Version: 0.3.0
 Architecture: all
 Section: Development
 Priority: optional
@@ -8,11 +8,11 @@ Depends: firmware (>= 15.0)
 Maintainer: axisovo
 Author: axisovo
 Tag: purpose::extension
-Filename: ./debs/com.axisovo.dsh-web_0.2.0_all.deb
+Filename: ./debs/com.axisovo.dsh-web_0.3.0_all.deb
 Size: 4852
-MD5sum: 74de902487ef95c9600f1262eee31341
-SHA1: 067be06a37f62521b2c7ea5ac2b2ab6aa65560c4
-SHA256: 789e070b0e5425e9492b0620fa0a588f8287481c02959fc4e40b49e1e3f26277
+MD5sum: 5b38a1652842ac58621bcaeb5f3eaec4
+SHA1: 831c56ec465675ddde99ff3bb56ea5ba2c96975d
+SHA256: 0429e58f43aca4075ede53fa129e22de2f6cf4c002e27bc1a58d089b0ba664f8
 Description: DSH 的 web 端控制入口：启动/重启/查看本地服务，与 CLI 包完全独立的目录。
 
 Package: com.axisovo.dsh-cli
