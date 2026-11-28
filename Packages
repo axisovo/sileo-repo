@@ -17,7 +17,7 @@ Description: DSH 原生客户端：WKWebView 壳 + 原生状态条、重启按�
 
 Package: com.axisovo.dsh-cli-lingjia
 Name: DSH CLI (lingjia)
-Version: 0.4.3
+Version: 0.4.4
 Architecture: all
 Section: Development
 Priority: optional
@@ -25,46 +25,10 @@ Depends: firmware (>= 15.0)
 Maintainer: axisovo
 Author: axisovo
 Tag: purpose::extension, role::hacker
-Filename: ./debs/dsh-cli-lingjia_0.4.3_all.deb
-Size: 83404
-MD5sum: e67be71ffe49113f6292b12102967000
-SHA1: b475850ec35da9fdff0468e07b66c5509bd8b809
-SHA256: eccb1000ad0c383eb77189aa1ba50115b7220a4ec2aef60e369e0e7ca0d97f34
+Filename: ./debs/dsh-cli-lingjia_0.4.4_all.deb
+Size: 83832
+MD5sum: cf2aa2eec5f62ecb79492cbe37ffa9ba
+SHA1: 368644da4178cf4abb4ce854d2a2988fad95a03c
+SHA256: d2cb6ac41edd4c0c83d2cdea61b170b4cf54c274616dd4861ac282a564995a06
 Description: DeepSeek Harness 纯 CLI 客户端，集成破甲（dsh-purge-lingjia）。
  提供 ds 命令行与 /purge 全套命令，不含 web 端适配层。
-
-Package: com.axisovo.dsh-ios-roothide-slim
-Name: DSH iOS RootHide (slim)
-Version: 0.3.0
-Architecture: all
-Section: Development
-Priority: optional
-Depends: firmware (>= 15.0)
-Maintainer: axisovo
-Author: axisovo
-Tag: purpose::extension, role::hacker
-Filename: ./debs/dsh-ios-roothide-slim_0.3.0_all.deb
-Size: 483988
-MD5sum: 966b21721436ac3987bd16175cd3ccbe
-SHA1: c6472469c42853883db103fcddc94310db06040d
-SHA256: 4aebf7148669c3bb2a18366d3b577b28c13ad9ce9eda5ccbb85f76271f560c75
-Description: DSH 双端的轻量档：只装 iOS 适配层与启动器，依赖设备已有的 dsh 安装。
- 提供 ds 命令行、本地 web 界面（Safari 16 适配 + 一键重启）与开机自启的 web 服务。
-
-Package: com.axisovo.dsh-ios-roothide
-Name: DSH iOS RootHide
-Version: 0.3.0
-Architecture: all
-Section: Development
-Priority: optional
-Depends: firmware (>= 15.0)
-Maintainer: axisovo
-Author: axisovo
-Tag: purpose::extension, role::hacker
-Filename: https://github.com/axisovo/sileo-repo/releases/download/v0.3.0/dsh-ios-roothide_0.3.0_all.deb
-Size: 42884036
-MD5sum: e153f60b4fc0039c0b81874897920956
-SHA1: 883b1029751a531816d177747b73b85e58ca73b1
-SHA256: a17167bea78f32bf88b9515ec61de3fbe3972474844d720fb76b2640865953c2
-Description: DeepSeek Harness 双端适配包（web 端 + cli 端），为 RootHide rootless 越狱准备。
- 提供 ds 命令行、本地 web 界面（Safari 16 适配 + 一键重启）与开机自启的 web 服务。
